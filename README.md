@@ -8,7 +8,7 @@
 <br/>
 <img src="assets/hardware.svg" alt="hardware: arduino · cisco packet tracer · logic design" />
 <br/>
-<img src="assets/tools.svg" alt="tools &amp; deployment: vs code · git · github · npm · linux · postman · figma · vercel · cloudflare" />
+<img src="assets/tools.svg" alt="tools &amp; deployment: vs code · git · github · npm · linux · vercel · cloudflare" />
 <br/>
 <img src="assets/ai.svg" alt="ai tools: claude · chatgpt" />
 <br/>
