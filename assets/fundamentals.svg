@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="326" height="52" viewBox="0 0 326 52">
+<style>
+.c{fill:#fff;stroke:#d0d7de;stroke-width:1.5}.i{fill:#000}
+.b{fill:#000;font:700 14px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.t{fill:#1f2328;font:700 14px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.s{fill:#1f2328;font:400 11px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){.t,.s{fill:#e6edf3}.c{stroke:#30363d}}
+</style>
+<circle cx="26" cy="26" r="22" class="c"/><text x="26" y="31" text-anchor="middle" class="b" font-size="11">DSA</text>
+<text x="62" y="26" class="t">fundamentals</text>
+<text x="158.8" y="27" class="s">data structures &amp; algorithms</text>
+</svg>
